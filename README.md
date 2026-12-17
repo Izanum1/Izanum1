@@ -8,7 +8,7 @@ Estudante de **Desenvolvimento de Sistemas** na Proz Educação (Uberlândia, MG
 ## Projetos em destaque
 - **Campo_Minado** — jogo Campo Minado em PHP
 - **Python** — repositório de estudos de Python (em construção)
-- **Front-End** — estudos de HTML, CSS e JavaScript
+- **Front-End** — estudos de HTML e CSS
 - **C** — fundamentos de programação e estruturas de dados
 - **Portf-lio** — portfólio pessoal
 
