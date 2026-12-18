@@ -6,11 +6,11 @@ Estudante de **Desenvolvimento de Sistemas** na Proz Educação (Uberlândia, MG
 `C` `PHP` `Python` `HTML` `CSS` `JavaScript` `Git` `GitHub`
 
 ## Projetos em destaque
-- **Campo_Minado** — jogo Campo Minado em PHP
-- **Python** — repositório de estudos de Python (em construção)
-- **Front-End** — estudos de HTML e CSS
-- **C** — fundamentos de programação e estruturas de dados
-- **Portf-lio** — portfólio pessoal
+- **[Campo Minado](https://campo-minado-d7tk.onrender.com/index.php)** — jogo web em PHP, JavaScript e CSS, publicado no Render ([código](https://github.com/Izanum1/Campo_Minado))
+- **[Portfólio pessoal](https://izanum1.github.io/Portf-lio/)** — HTML, CSS e JavaScript no GitHub Pages ([código](https://github.com/Izanum1/Portf-lio))
+- **[Nossa História](https://izanum1.github.io/Nossa_Historia/)** — site pessoal em HTML, CSS e JavaScript no GitHub Pages ([código](https://github.com/Izanum1/Nossa_Historia))
+- **[Front-End](https://github.com/Izanum1/Front-End)** — estudos de HTML e CSS
+- **[C](https://github.com/Izanum1/C)** — fundamentos de programação e estruturas de dados
 
 ## Contato
 - E-mail: mnick2707@gmail.com
